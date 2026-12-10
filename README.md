@@ -11,7 +11,7 @@ Palestine · Open to remote · [rovira.dev](https://rovira.dev) · [LinkedIn](ht
 **[Cafi](https://github.com/engreemmnsba/cafi-manager-showcase)**: café management (table sessions, customer debts, wallets, staff salaries), permissions checked on the server.
 Live at a café · [Try the web app](https://rovira.dev/cafe-app/) · ASP.NET Core 8 · SQL Server · Flutter
 
-**Nour Network**: network-card distribution with distributors, regions and automatic delivery to online stores.
+**Network-card distribution app** (built for a client): distributors, regions and automatic delivery to online stores.
 [On Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mynour) · Flutter · Firebase
 
 **Mahali**: multi-tenant shop app for sales, customer debts and staff, with per-shop data isolation.
