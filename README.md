@@ -1,33 +1,33 @@
 # Hi, I'm Reem Mansour 👋
 
-**Full-Stack Software Engineer** building multi-tenant SaaS products end-to-end — from data modeling and APIs to deployment and post-launch support.
+**Full-Stack Developer** (Flutter · ASP.NET Core · Firebase). I build multi-tenant apps end to end, from data model and API to deployment and support.
 
-- 🚀 **10+ production systems** delivered, most of them multi-tenant SaaS
-- ⚙️ **Backend:** ASP.NET Core · Node.js · Firebase · SQL Server
-- 📱 **Frontend & Mobile:** Flutter (Android · iOS · Web · Windows)
-- ☁️ **Cloud & DevOps:** DigitalOcean · Docker · nginx · systemd · GitHub Actions · Cloudflare
+Palestine · Open to remote · [rovira.dev](https://rovira.dev) · [LinkedIn](https://linkedin.com/in/reem-mansour-a76938247) · reem.mns.ba@gmail.com
 
 ---
 
-## 🚀 Featured Projects
+## Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| **Daftari** | Multi-tenant retail POS SaaS — one codebase serving unlimited shops, with per-tenant data isolation verified by automated emulator tests | Flutter · Firebase · Cloud Functions |
-| **Cafi** | Café management SaaS — billing, wallets, inventory, staff advances, permission-based access enforced server-side | ASP.NET Core · SQL Server · Flutter |
-| **AI Agents Automation** | Multi-agent bot integrating WhatsApp, Telegram, LinkedIn and Instagram, with CI/CD via GitHub Actions self-hosted runner | Node.js · Claude API · Firestore |
-| **Shabakty** | Network cards distribution SaaS with self-service signup, trial period, super-admin panel and a role-aware AI assistant | Flutter · Firebase · Node.js |
+**[Cafi](https://github.com/engreemmnsba/cafi-manager-showcase)**: café management (table sessions, customer debts, wallets, staff salaries), permissions checked on the server.
+Live at a café · [Try the web app](https://rovira.dev/cafe-app/) · ASP.NET Core 8 · SQL Server · Flutter
 
-## 🛠️ How I Work
+**Network-card distribution app** (built for a client): distributors, regions and automatic delivery to online stores.
+[On Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mynour) · Flutter · Firebase
 
-- **Own the whole lifecycle** — requirements → architecture → build → deploy → support.
-- **Protect production** — safe migrations with maintenance mode, staged rollouts, health-checked deployments.
-- **Security by default** — RBAC, custom claims, tenant isolation, least-privilege servers, secrets out of Git.
+**Mahali**: multi-tenant shop app for sales, customer debts and staff, with per-shop data isolation.
+Flutter · Firebase
 
-## 📫 Contact
+**[AI Workforce](https://github.com/engreemmnsba/rovira-ai-agents-showcase)**: a team of AI agents (WhatsApp sales assistant, content, research, testing) with a human approval gate before any outside action.
+Running 24/7 on my server · Node.js · Claude API · Firestore
 
-- 🌐 [rovira.dev](https://rovira.dev)
-- 💼 [LinkedIn](https://linkedin.com/in/reem-mansour-a76938247)
-- ✉️ reem.mns.ba@gmail.com
+## Stack
 
-📍 Gaza, Palestine · Open to remote roles
+- **Backend:** ASP.NET Core (C#) · SQL Server · Firebase · Node.js
+- **Frontend & Mobile:** Flutter (Android · iOS · Web · Windows) · Android (Java)
+- **Cloud & DevOps:** DigitalOcean · nginx · systemd · Docker · GitHub Actions · Cloudflare
+
+## How I Work
+
+- **Own the whole lifecycle:** requirements → architecture → build → deploy → support.
+- **Protect production:** database migrations on startup and versioned releases from GitHub Actions; on the AI Workforce, tests gate every deploy and a failed release rolls back automatically.
+- **Security by default:** role-based permissions checked on the server, tenant isolation, secrets out of Git.
