@@ -11,15 +11,18 @@ Palestine · Open to remote · [rovira.dev](https://rovira.dev) · [LinkedIn](ht
 ## Apps on Google Play
 
 - **Cafi**: café management. [Google Play](https://play.google.com/store/apps/details?id=com.cafemanagement.cafe_management_app) · [Showcase](https://github.com/engreemmnsba/cafi-manager-showcase)
-- **Nour Network**: card distribution for a real client. [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mynour) · [Showcase (Shabakti)](https://github.com/engreemmnsba/shabakti-showcase)
-- **Mahali**: multi-tenant shop app (sales, debts, staff). [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mahali)
+- **Nour Network**: card distribution for one internet network (a real client). [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mynour) · its multi-network version is [Shabakti](https://github.com/engreemmnsba/shabakti-showcase)
+- **Mahali**: multi-tenant shop app (sales, debts, staff). [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mahali) · [Showcase](https://github.com/engreemmnsba/mahali-showcase)
 
 ## Showcases
 
 **[Cafi](https://github.com/engreemmnsba/cafi-manager-showcase)**: table sessions, customer debts, wallets and salaries, with permissions checked on the server.
 Live at a café · [Web app](https://rovira.dev/cafe-app/) · ASP.NET Core · SQL Server · Flutter
 
-**[Shabakti](https://github.com/engreemmnsba/shabakti-showcase)**: multi-tenant SaaS for internet network owners. It grew out of Nour Network, a card-distribution app I built for a client: first in native Android (Java), then rebuilt in Flutter, and that rebuild became Shabakti.
+**[Mahali](https://github.com/engreemmnsba/mahali-showcase)**: point of sale, customer debts, expenses and staff permissions for small shops. Any shop owner signs up and gets their own isolated shop.
+On Google Play · Android, Web, Windows · Flutter · Firebase · Cloud Functions
+
+**[Shabakti](https://github.com/engreemmnsba/shabakti-showcase)**: multi-tenant SaaS for internet network owners: the same idea as Nour Network, but many networks on one platform. It grew out of Nour Network, a card-distribution app I built for a client: first in native Android (Java), then rebuilt in Flutter, and that rebuild became Shabakti.
 Flutter · Firebase · Cloud Functions
 
 **[Driving School](https://github.com/engreemmnsba/driving-school-showcase)**: students, lessons, exams and payments, with a login for every role.
