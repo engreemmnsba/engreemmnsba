@@ -51,3 +51,4 @@ ASP.NET Core · nginx · GitHub Actions
 - **Own the whole lifecycle:** requirements → architecture → build → deploy → support.
 - **Protect production:** database migrations on startup and versioned releases from GitHub Actions; on the AI Workforce, tests gate every deploy and a failed release rolls back automatically.
 - **Security by default:** role-based permissions checked on the server, tenant isolation, secrets out of Git.
+- **AI-assisted, human-led:** I build with AI coding tools (Claude Code, Cursor). I set the architecture, review every change, own security and testing, and ship it. The AI writes drafts; I decide what goes to production.
