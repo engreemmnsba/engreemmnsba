@@ -1,29 +1,45 @@
-# Hi, I'm Reem Mansour 👋
+# Hi, I'm Reem Mansour
 
-**Full-Stack Developer** (Flutter · ASP.NET Core · Firebase). I build multi-tenant apps end to end, from data model and API to deployment and support.
+**Full-Stack Developer · Flutter & ASP.NET Core**
 
-Palestine · Open to remote · [rovira.dev](https://rovira.dev) · [LinkedIn](https://linkedin.com/in/reem-mansour-a76938247) · reem.mns.ba@gmail.com
+I build multi-tenant apps end to end, from data model and API to deployment and support.
+
+Palestine · Open to remote · [rovira.dev](https://rovira.dev) · [LinkedIn](https://www.linkedin.com/in/reem-mansour-a76938247) · reem.mns.ba@gmail.com
 
 ---
 
-## Projects
+## Apps on Google Play
 
-**[Cafi](https://github.com/engreemmnsba/cafi-manager-showcase)**: café management (table sessions, customer debts, wallets, staff salaries), permissions checked on the server.
-Live at a café · [Try the web app](https://rovira.dev/cafe-app/) · ASP.NET Core 8 · SQL Server · Flutter
+- **Cafi**: café management. [Google Play](https://play.google.com/store/apps/details?id=com.cafemanagement.cafe_management_app) · [Showcase](https://github.com/engreemmnsba/cafi-manager-showcase)
+- **Nour Network**: card distribution for a real client. [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mynour) · [Showcase (Shabakti)](https://github.com/engreemmnsba/shabakti-showcase)
+- **Mahali**: multi-tenant shop app (sales, debts, staff). [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mahali)
 
-**Network-card distribution app** (built for a client): distributors, regions and automatic delivery to online stores.
-[On Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mynour) · Flutter · Firebase
+## Showcases
 
-**Mahali**: multi-tenant shop app for sales, customer debts and staff, with per-shop data isolation.
-Flutter · Firebase
+**[Cafi](https://github.com/engreemmnsba/cafi-manager-showcase)**: table sessions, customer debts, wallets and salaries, with permissions checked on the server.
+Live at a café · [Web app](https://rovira.dev/cafe-app/) · ASP.NET Core · SQL Server · Flutter
 
-**[AI Workforce](https://github.com/engreemmnsba/rovira-ai-agents-showcase)**: a team of AI agents (WhatsApp sales assistant, content, research, testing) with a human approval gate before any outside action.
+**[Shabakti](https://github.com/engreemmnsba/shabakti-showcase)**: multi-tenant SaaS for internet network owners. It grew out of Nour Network, a card-distribution app I built for a client: first in native Android (Java), then rebuilt in Flutter, and that rebuild became Shabakti.
+Flutter · Firebase · Cloud Functions
+
+**[Driving School](https://github.com/engreemmnsba/driving-school-showcase)**: students, lessons, exams and payments, with a login for every role.
+Flutter · Firebase · Cloud Functions (TypeScript)
+
+**[Aid Management](https://github.com/engreemmnsba/aid-management-showcase)**: families, sites, aid projects and deliveries for a relief organization, replacing Excel sheets.
+ASP.NET Core MVC · EF Core · SQL Server
+
+**[AI Workforce](https://github.com/engreemmnsba/rovira-ai-agents-showcase)**: a team of AI agents with a human approval gate before any outside action.
 Running 24/7 on my server · Node.js · Claude API · Firestore
+
+**[rovira.dev](https://github.com/engreemmnsba/rovira-portfolio-showcase)**: my company's bilingual portfolio site and admin panel. [Live](https://rovira.dev)
+ASP.NET Core · nginx · GitHub Actions
+
+**[Native Android](https://github.com/engreemmnsba/android-native-showcase)**: two Java apps from before Flutter, including the first version of Nour Network.
 
 ## Stack
 
 - **Backend:** ASP.NET Core (C#) · SQL Server · Firebase · Node.js
-- **Frontend & Mobile:** Flutter (Android · iOS · Web · Windows) · Android (Java)
+- **Mobile & Frontend:** Flutter (Android · iOS · Web · Windows) · Android (Java)
 - **Cloud & DevOps:** DigitalOcean · nginx · systemd · Docker · GitHub Actions · Cloudflare
 
 ## How I Work
