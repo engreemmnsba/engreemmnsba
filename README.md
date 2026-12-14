@@ -13,6 +13,7 @@ Palestine · Open to remote · [rovira.dev](https://rovira.dev) · [LinkedIn](ht
 - **Cafi**: café management. [Google Play](https://play.google.com/store/apps/details?id=com.cafemanagement.cafe_management_app) · [Showcase](https://github.com/engreemmnsba/cafi-manager-showcase)
 - **Nour Network**: card distribution for one internet network (a real client). [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mynour) · its multi-network version is [Shabakti](https://github.com/engreemmnsba/shabakti-showcase)
 - **Mahali**: multi-tenant shop app (sales, debts, staff). [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.mahali) · [Showcase](https://github.com/engreemmnsba/mahali-showcase)
+- **Driving School**: students, lessons, payments and receipts for a driving school. [Google Play](https://play.google.com/store/apps/details?id=dev.rovira.taqaddum) · [Showcase](https://github.com/engreemmnsba/driving-school-showcase)
 
 ## Showcases
 
